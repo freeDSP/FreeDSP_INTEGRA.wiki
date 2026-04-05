@@ -7,7 +7,7 @@ In recent years, I have frequently used DSP-based channel dividers, but I began 
 
 In the Duo version, all signal paths from the DSP to the power amplifier are fully digital, resulting in excellent sound quality when using sources such as Raspberry Pi, S/PDIF, or USB. However, when using an RCA analog input, the sound quality was not satisfactory, and as a result, I rarely used this configuration. Although I had planned to release the design information, updates to MPLAB made it impossible to compile the PIC microcontroller firmware, and the project remained untouched for over a year.
 
-For the 4-channel Amplifier embedded version, I decided to adopt a higher-performance ADC. I considered using ADCs from AKM, which offer the following lineup:
+For the 4-channel Amplifier embedded version, I decided to pick up a higher-performance ADC. I considered using ADCs from AKM, which offer the following lineup:
 
 * AK5552 (standard 2-channel ADC)
 * AK5554 (standard 4-channel ADC)
