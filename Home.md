@@ -23,7 +23,7 @@ As a result, when I built a prototype using the AK5554 and performed measurement
 
 # Index
 1. [Design Concept](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/Design-Concept)
-2. Circuit Design
+2. [Circuit Design](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/Circuit-Design)
 3. Board Design
 4. Building
 5. Mesurement
