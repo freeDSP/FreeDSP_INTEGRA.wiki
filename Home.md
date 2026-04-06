@@ -22,8 +22,8 @@ Second, the AK5574 and AK5554 are pin-compatible. Therefore, if higher performan
 As a result, when I built a prototype using the AK5554 and performed measurements, the achieved ADC performance exceeded my expectations.  
 
 # Index
-1. [Design Concept](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/Design-Concept)
-2. [Circuit Design](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/Circuit-Design)
+1. [Design Concept](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/1.-Design-Concept)
+2. [Circuit Design](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/2.-Circuit-Design)
 3. [Board Design](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/3.-Board-Design)
 4. Building
 5. Mesurement
