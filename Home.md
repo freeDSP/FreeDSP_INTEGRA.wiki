@@ -26,7 +26,7 @@ As a result, when I built a prototype using the AK5554 and performed measurement
 2. [Circuit Design](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/2.-Circuit-Design)
 3. [Board Design](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/3.-Board-Design)
 4. [Building](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/4.-Building)
-5. Mesurement
+5. [Measurement](https://github.com/freeDSP/FreeDSP_INTEGRA/wiki/5.-Measurement)
 6. SigmaStudio Projects
 7. Pictures
 
