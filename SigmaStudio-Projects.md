@@ -6,7 +6,7 @@ Download Page
 #### Calculate the index value for Crossover-Frequency.  
  Low-End Frequency = FL [Hz]  
  High-End Frequency = FH [Hz]  
- Number of Steps = N [steps]  
+ Number of Curve Steps = N [steps]  
 
 |Index | Crossover-Frequency | 
 |------|---------------------|  
