@@ -15,7 +15,7 @@ Download Page
 |     2| F2 = F1 * (FH/FL)^(1/(N-1))|   
 |     3| F3 = F2 * (FH/FL)^(1/(N-1))|   
 |      |                     |  
-|     n| Fn = F(n-1) * (FH/FL)^(1/(N-1))|     
+|     _n_| Fn = F(n-1) * (FH/FL)^(1/(N-1))|     
 |      |                     |  
 |   N-1| FH = F(N-2) * (FH/FL)^(1/(N-1))|  
 
