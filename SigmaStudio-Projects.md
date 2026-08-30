@@ -17,7 +17,7 @@ Download Page
 |      |                     |  
 |     n| Fn = F(n-1) * (FH/FL)^(1/(N-1))|     
 |      |                     |  
-|     N| FH = F(N-1) * (FH/FL)^(1/(N-1))|  
+|   N-1| FH = F(N-2) * (FH/FL)^(1/(N-1))|  
 
 ## LR8 2way Channel Divider
 * 48dB/oct Cut-off
