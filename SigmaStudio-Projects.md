@@ -4,19 +4,20 @@ Download Page
 
 ### Sweepable Crossover  
 #### Calculate the index value for Crossover-Frequency.  
- Low-End Frequency = FL  
- High-End Frequency = FH  
- Number of Steps = N  
+ Low-End Frequency = FL [Hz]  
+ High-End Frequency = FH [Hz]  
+ Number of Steps = N [steps]  
 
 |Index | Crossover-Frequency | 
 |------|---------------------|  
 |     0| FL                  |   
-|     1| F1 = FL * (FH/FL)^(1(N-1))|   
-|     2| F2 = F1 * (FH/FL)^(1(N-1))|   
-|     3| F3 = F2 * (FH/FL)^(1(N-1))|   
+|     1| F1 = FL * (FH/FL)^(1/(N-1))|   
+|     2| F2 = F1 * (FH/FL)^(1/(N-1))|   
+|     3| F3 = F2 * (FH/FL)^(1/(N-1))|   
 |      |                     |  
-|     n| Fn = F(n-1) * (FH/FL)^(1(N-1))|   
-  
+|     n| Fn = F(n-1) * (FH/FL)^(1/(N-1))|     
+|      |                     |  
+|     N| FH = F(N-1) * (FH/FL)^(1/(N-1))|  
 
 ## LR8 2way Channel Divider
 * 48dB/oct Cut-off
