@@ -19,14 +19,14 @@
 ## 2-Way Multi-Amp 
 
 ### 24dB/oct Variable Crossover Frequency Project
-* [2way Multi-Amp Project. Variable Crossover Freq.](https://github.com/freeDSP/FreeDSP_INTEGRA/commit/e6b03f53c60d5270827e0d617df2b381667c12f1)  
+* [2way Multi-Amp Project. Variable Crossover Freq.]()  
   DSP: ADAU1452  
   SW1: Band Selector for Crossover Frequency (50Hz-500Hz or 500Hz-5kHz)  
   RV1: Crossover Frequency Adjust  
   RV2: Tweeter Delay Time Control  
 
 ### 24dB/oct Fixed Crossover Frequency Project
-* [INTEGRA_QUAD_Default_LR24_Sweep2way.dspproj](https://github.com/freeDSP/FreeDSP_INTEGRA/blob/main/SigmaStudio/INTEGRA_QUAD_Default_LR24_Sweep2way.dspproj)  
+* [INTEGRA_QUAD_Default_LR24_Sweep2way.dspproj](https://github.com/freeDSP/FreeDSP_INTEGRA/commit/e6b03f53c60d5270827e0d617df2b381667c12f1)  
   DSP: ADAU1452  
   SW1:   
   RV1:   
