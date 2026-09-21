@@ -1,14 +1,14 @@
 ***  
 ## Template Project
 ### ADAU1466 Version Project  
-* [INTEGRA QUAD ADAU1466 version Signal Through Project](https://github.com/freeDSP/FreeDSP_INTEGRA/commit/2be2f7ecbf4d1291789b635034334ec88cec6cac)  
+* [INTEGRA QUAD ADAU1466 version Signal Through Project]()  
   DSP: ADAU1466  
   SW1:   
   RV1:   
   RV2:   
   
 ### ADAU1452 Version Project  
-* [INTEGRA QUAD ADAU1452 Signal Turough Project](https://github.com/freeDSP/FreeDSP_INTEGRA/blob/main/SigmaStudio/INTEGRA_QUAD_Default_Turough.dspproj)  
+* [INTEGRA QUAD ADAU1452 Signal Turough Project](https://github.com/freeDSP/FreeDSP_INTEGRA/commit/2be2f7ecbf4d1291789b635034334ec88cec6cac)  
   DSP: ADAU1452  
   SW1:   
   RV1:   
