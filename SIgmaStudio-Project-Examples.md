@@ -1,7 +1,7 @@
 ***  
 ## Template Project
 ### ADAU1466 Version Project  
-* [INTEGRA QUAD ADAU1466 version Signal Through Project]()  
+* [INTEGRA QUAD ADAU1466 version Signal Through Project](https://github.com/freeDSP/FreeDSP_INTEGRA/tree/main/SigmaStudio/ADAU1452)  
   DSP: ADAU1466  
   SW1:   
   RV1:   
@@ -19,7 +19,7 @@
 ## 2-Way Multi-Amp 
 
 ### 24dB/oct Variable Crossover Frequency Project
-* [2way Multi-Amp Project. Variable Crossover Freq.]()  
+* [2way Multi-Amp Project. Variable Crossover Freq.](https://github.com/freeDSP/FreeDSP_INTEGRA/tree/main/SigmaStudio/ADAU1452)  
   DSP: ADAU1452  
   SW1: Band Selector for Crossover Frequency (50Hz-500Hz or 500Hz-5kHz)  
   RV1: Crossover Frequency Adjust  
